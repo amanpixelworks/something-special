@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Birthday Made of Love</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#fff8f3;color:#593a43;
+ font-family:Georgia,serif;text-align:center;
+ overflow-x:hidden;
+}
+:root{--pink:#d98fa1;--wine:#783c50;--gold:#bd9661;--cream:#fff8f3}
+section{
+ min-height:100vh;padding:75px 22px;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ position:relative;
+}
+.hero{
+ background:linear-gradient(145deg,#fff5ed,#f6dfe0,#f9eee4);
+}
+.eyebrow{
+ font:11px Arial;letter-spacing:4px;
+ text-transform:uppercase;color:#a66c79;
+}
+h1{font-size:clamp(42px,9vw,76px);
+ color:var(--wine);margin:22px 0;line-height:1.1}
+h2{font-size:clamp(30px,6vw,46px);
+ color:var(--wine);margin:20px 0}
+p{font-size:17px;line-height:1.9;
+ max-width:620px;margin:12px auto}
+.flower{font-size:45px;margin:15px}
+button{
+ border:0;background:var(--wine);color:white;
+ padding:15px 28px;border-radius:30px;
+ font-size:14px;cursor:pointer;margin-top:25px;
+ transition:.3s;
+}
+button:hover{background:#a65c74;transform:translateY(-3px)}
+.paper{
+ background:#fffdf9;padding:35px 25px;
+ border:1px solid #e9c9c6;
+ border-radius:8px;max-width:650px;width:100%;
+ box-shadow:0 15px 45px #8e56631c;
+}
+.envelope{
+ font-size:100px;cursor:pointer;
+ transition:.4s;display:inline-block;
+ margin:25px;
+}
+.envelope:hover{transform:scale(1.12) rotate(-5deg)}
+.hidden{display:none!important}
+.wishes{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:13px;max-width:650px;width:100%;margin-top:25px;
+}
+.wish{
+ padding:20px 10px;background:#fffdf9;
+ border:1px solid #e8c8c9;border-radius:15px;
+ cursor:pointer;min-height:130px;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;
+}
+.wish strong{color:var(--wine);font-size:17px}
+.wish span{font-size:13px;line-height:1.6;margin-top:12px}
+.cake{font-size:100px;margin:20px}
+.poem{
+ font-size:20px;line-height:2;
+ color:#955a70;font-style:italic;margin:25px 0;
+}
+.final{
+ background:linear-gradient(145deg,#f5dfe1,#fff7ef);
+}
+.signature{font-size:25px;color:var(--wine);margin-top:25px}
+footer{padding:25px;color:#a77d82;font:12px Arial}
+@media(max-width:500px){
+ .wishes{grid-template-columns:1fr}
+ .wish{min-height:100px}
+}
+</style>
+</head>
+<body>
+
+<section class="hero" id="home">
+<div class="flower">🌷</div>
+<div class="eyebrow">A celebration made with love</div>
+<h1>It's Your<br>Special Day!</h1>
+<p>Some days are beautiful, but some people make every day beautiful.</p>
+<p>Today, the celebration is all yours. ❤️</p>
+<button onclick="go('envelope')">A Little Surprise For You →</button>
+<div class="flower">🌸</div>
+</section>
+
+<section id="envelope">
+<div class="eyebrow">Something from my heart</div>
+<h2>A Letter, Just For You</h2>
+<p>There are a few feelings I couldn't fit into an ordinary birthday wish.</p>
+<div class="envelope" onclick="openLetter()" id="env">💌</div>
+<p id="hint">Tap the envelope to open your letter.</p>
+<div class="paper hidden" id="letter">
+<h2>My Dearest Hubby, ❤️</h2>
+
+<p>First of all, HAPPY BIRTHDAY, my favourite human! 🌷</p>
+
+<p>I wish I could explain what you mean to me, but honestly, sometimes even a thousand words feel too small for the feelings I carry in my heart for you.</p>
+
+<p>You came into my life and slowly became someone I look forward to, someone whose little messages can make me smile, someone whose happiness matters to me even when I cannot do anything but wish the best for him.</p>
+
+<p>Your words, your care, your little ways of making me smile, and even the smallest things about you have become precious to me.</p>
+
+<p><strong>You know what I wish for you?</strong></p>
+
+<p>I wish you a life where you never have to question your worth. A life full of genuine happiness, endless success, peaceful nights and beautiful mornings. I wish Allah protects you from every sadness, removes every difficulty from your path and grants you everything your heart quietly asks for. Ameen. 🤍</p>
+
+<p>And I have a little wish for myself too...</p>
+
+<p>I hope one day we won't have to express everything through messages. I hope there comes a day when I can celebrate your birthday beside you, look into your eyes, see that beautiful smile and tell you in person how much you mean to me.</p>
+
+<p>I want to collect beautiful memories with you, laugh over silly things, celebrate your little achievements and be someone who makes your difficult days feel a little easier.</p>
+
+<p>I don't promise that every day will be perfect, but I hope we always find reasons to smile, understand each other and keep choosing the beautiful things between us.</p>
+
+<div class="poem">
+You are someone's favourite notification,<br>
+Someone's sweetest thought,<br>
+Someone's reason to smile,<br>
+And someone's favourite moon<br>
+In this entire universe. 🌙
+</div>
+
+<p><strong>If I could make one birthday wish for myself, it would be to see you happy in every chapter of your life.</strong></p>
+
+<p>Happy Birthday once again, my Moonlight. Never stop shining, never stop dreaming, and never forget how special you are.</p>
+
+<p>With all the love my little heart can hold,</p>
+
+<p><strong>Your Malika G. 👑❤️</strong></p>
+
+<button onclick="go('wishes')">Read Your Special Wishes →</button>
+</div>
+</section>
+
+<section id="wishes">
+<div class="eyebrow">Three little wishes for you</div>
+<h2>Things I Wish For You</h2>
+<p>There are three little wishes I am sending your way today. Tap each one. 🌷</p>
+<div class="wishes">
+<div class="wish" onclick="reveal(this,'May Allah bless you with good health, peace and a heart full of happiness. Ameen. 🤍')">
+<strong>01. Happiness</strong>
+<span>Tap to reveal ✨</span>
+</div>
+<div class="wish" onclick="reveal(this,'May every dream you work for come true, and may success always find its way to you. ❤️')">
+<strong>02. Success</strong>
+<span>Tap to reveal ✨</span>
+</div>
+<div class="wish" onclick="reveal(this,'May your life always be surrounded by genuine love, beautiful moments and people who care. 🌸')">
+<strong>03. Love</strong>
+<span>Tap to reveal ✨</span>
+</div>
+</div>
+<button onclick="go('cake')">One More Surprise 🎂</button>
+</section>
+
+<section id="cake">
+<div class="eyebrow">Make a little birthday wish</div>
+<h2>A Cake For You!</h2>
+<div class="cake" id="cakeIcon">🎂</div>
+<p id="cakeText">Close your eyes, make a wish and tap the cake. ❤️</p>
+<button onclick="blow()">Make Your Wish ✨</button>
+<button onclick="go('final')" style="background:#b98291">Continue →</button>
+</section>
+
+<section class="final" id="final">
+<div class="flower">💐</div>
+<div class="eyebrow">A little poem for you</div>
+<h2>To Someone Special</h2>
+<div class="poem">
+May your mornings bring you light,<br>
+May your dreams take their flight.<br>
+May your heart never lose its glow,<br>
+And may happiness wherever you go.<br><br>
+Another year, another beautiful start,<br>
+Always remember you hold a special place in my heart.
+</div>
+<p>Happy Birthday, meri jan. ❤️</p>
+<p>May this year be kinder, brighter and more beautiful than the last.</p>
+<div class="signature">Forever, Your Malika G. 👑</div>
+<div class="flower">🌷</div>
+<button onclick="go('home')">Read Again ♡</button>
+</section>
+
+<footer>Made with love, from one heart to another. ♡</footer>
+
+<script>
+function go(id){
+ document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+function openLetter(){
+ document.getElementById('letter').classList.remove('hidden');
+ document.getElementById('env').textContent='💝';
+ document.getElementById('hint').classList.add('hidden');
+}
+function reveal(el,message){
+ el.innerHTML='<strong>♡</strong><span>'+message+'</span>';
+ el.style.background='#f8e7e6';
+}
+function blow(){
+ document.getElementById('cakeIcon').textContent='🍰';
+ document.getElementById('cakeText').textContent=
+ 'Your wish has been sent to the universe! May it come true. ❤️';
+}
+</script>
+</body>
+</html>
